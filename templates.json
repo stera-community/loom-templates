@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "updated": "2026-03-26",
+  "templates": [
+    {
+      "id": "nextjs-saas-starter",
+      "name": "Next.js SaaS Starter",
+      "description": "SaaS boilerplate with auth, dashboard, and API routes",
+      "stack": ["Next.js", "Tailwind", "Prisma"],
+      "category": "web",
+      "path": "templates/nextjs-saas-starter"
+    },
+    {
+      "id": "react-landing-page",
+      "name": "React Landing Page",
+      "description": "Modern landing page with sections, CTA, and responsive design",
+      "stack": ["React", "Vite", "Tailwind"],
+      "category": "web",
+      "path": "templates/react-landing-page"
+    },
+    {
+      "id": "fastapi-fullstack",
+      "name": "FastAPI Full-Stack",
+      "description": "Full-stack app with API backend and React frontend",
+      "stack": ["FastAPI", "React", "PostgreSQL"],
+      "category": "web",
+      "path": "templates/fastapi-fullstack"
+    },
+    {
+      "id": "express-api",
+      "name": "Express API",
+      "description": "REST API with auth, validation, and database",
+      "stack": ["Express", "TypeScript", "Prisma"],
+      "category": "api",
+      "path": "templates/express-api"
+    },
+    {
+      "id": "fastapi-microservice",
+      "name": "FastAPI Microservice",
+      "description": "Microservice with health checks, OpenAPI docs, and Docker",
+      "stack": ["FastAPI", "SQLAlchemy", "Docker"],
+      "category": "api",
+      "path": "templates/fastapi-microservice"
+    },
+    {
+      "id": "go-cli-tool",
+      "name": "Go CLI Tool",
+      "description": "CLI tool scaffold with commands, flags, and config",
+      "stack": ["Go", "Cobra"],
+      "category": "api",
+      "path": "templates/go-cli-tool"
+    },
+    {
+      "id": "github-bot",
+      "name": "GitHub Bot",
+      "description": "GitHub bot that responds to issues, PRs, and webhooks",
+      "stack": ["Node.js", "Probot"],
+      "category": "automation",
+      "path": "templates/github-bot"
+    },
+    {
+      "id": "discord-bot",
+      "name": "Discord Bot",
+      "description": "Discord bot with slash commands and event handlers",
+      "stack": ["Python", "discord.py"],
+      "category": "automation",
+      "path": "templates/discord-bot"
+    },
+    {
+      "id": "cron-pipeline",
+      "name": "Cron Pipeline",
+      "description": "Scheduled data pipeline with retry and logging",
+      "stack": ["Python", "APScheduler"],
+      "category": "automation",
+      "path": "templates/cron-pipeline"
+    },
+    {
+      "id": "ai-chat-app",
+      "name": "AI Chat App",
+      "description": "Chat interface with streaming, history, and system prompts",
+      "stack": ["Next.js", "OpenAI SDK"],
+      "category": "ai",
+      "path": "templates/ai-chat-app"
+    },
+    {
+      "id": "data-dashboard",
+      "name": "Data Dashboard",
+      "description": "Interactive data visualization dashboard",
+      "stack": ["Streamlit", "Pandas"],
+      "category": "ai",
+      "path": "templates/data-dashboard"
+    }
+  ]
+}
